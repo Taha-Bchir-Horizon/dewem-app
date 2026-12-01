@@ -1,0 +1,17 @@
+{
+  "name": "@formora/config",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./eslint/next": "./eslint/next.mjs",
+    "./prettier": "./prettier.mjs",
+    "./typescript/base.json": "./typescript/base.json",
+    "./typescript/library.json": "./typescript/library.json",
+    "./typescript/nextjs.json": "./typescript/nextjs.json"
+  },
+  "dependencies": {
+    "eslint-config-next": "^16.4.6",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier-plugin-tailwindcss": "^0.6.14"
+  }
+}

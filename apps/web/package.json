@@ -1,0 +1,32 @@
+{
+  "name": "@formora/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "pnpm copy:swagger-assets && next build",
+    "copy:swagger-assets": "node scripts/copy-swagger-assets.mjs",
+    "dev": "pnpm copy:swagger-assets && next dev",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@formora/auth": "workspace:*",
+    "@formora/database": "workspace:*",
+    "@formora/ui": "workspace:*",
+    "@formora/utils": "workspace:*",
+    "@formora/validators": "workspace:*",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "swagger-ui-dist": "^5.36.0"
+  },
+  "devDependencies": {
+    "@formora/config": "workspace:*",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "openapi-types": "^12.1.3",
+    "tailwindcss": "^4.3.5"
+  }
+}
