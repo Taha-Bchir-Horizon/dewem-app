@@ -1,8 +1,8 @@
 import { globalIgnores } from 'eslint/config';
-import formoraNextConfig from '@formora/config/eslint/next';
+import dewemNextConfig from '@dewem/config/eslint/next';
 
 export default [
-  ...formoraNextConfig,
+  ...dewemNextConfig,
   {
     settings: {
       react: {

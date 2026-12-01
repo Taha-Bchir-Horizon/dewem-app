@@ -3,12 +3,12 @@ import type { OpenAPIV3 } from 'openapi-types';
 export const openApiDocument: OpenAPIV3.Document = {
   openapi: '3.0.3',
   info: {
-    title: 'Formora API',
+    title: 'Dewem API',
     version: '0.1.0',
     description:
-      'HTTP API for Formora. Product endpoints will be documented here as they are introduced.',
+      'HTTP API for Dewem. Product endpoints will be documented here as they are introduced.',
   },
-  servers: [{ url: '/', description: 'Current Formora deployment' }],
+  servers: [{ url: '/', description: 'Current Dewem deployment' }],
   tags: [{ name: 'System', description: 'Service status endpoints' }],
   paths: {
     '/api/health': {

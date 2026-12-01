@@ -1,5 +1,5 @@
 {
-  "name": "@formora/auth",
+  "name": "@dewem/auth",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -11,10 +11,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@formora/database": "workspace:*",
+    "@dewem/database": "workspace:*",
     "@supabase/supabase-js": "^2.120.0"
   },
   "devDependencies": {
-    "@formora/config": "workspace:*"
+    "@dewem/config": "workspace:*"
   }
 }

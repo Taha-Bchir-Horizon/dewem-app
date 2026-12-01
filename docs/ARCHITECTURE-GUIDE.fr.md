@@ -1,13 +1,13 @@
-# Architecture de Formora : guide pour débutants
+# Architecture de Dewem : guide pour débutants
 
-Ce guide explique comment les principales parties de Formora s'articulent,
+Ce guide explique comment les principales parties de Dewem s'articulent,
 sans supposer de connaissances préalables sur les monorepos, Next.js ou
 Supabase. Pour installer le projet, commencez par le
 [guide d'installation](./SETUP.fr.md).
 
 ## En bref
 
-Formora est un dépôt unique qui contient une application web et du code
+Dewem est un dépôt unique qui contient une application web et du code
 réutilisable. L'application web est construite avec Next.js. Elle peut
 afficher les pages dans le navigateur et exécuter du code côté serveur ; à ce
 stade, il n'est donc pas nécessaire d'avoir une application backend séparée.
@@ -31,7 +31,7 @@ fonctionnalités et tous les flux de données ne sont pas encore implémentés.
 ## Que signifie « monorepo » ?
 
 Un **monorepo** est un dépôt Git unique qui contient plusieurs applications
-et packages associés. Formora utilise les **workspaces pnpm** pour installer
+et packages associés. Dewem utilise les **workspaces pnpm** pour installer
 et relier ces éléments, et **Turborepo** pour exécuter des commandes comme
 les vérifications de code, de types et de build sur l'ensemble du dépôt.
 
@@ -45,7 +45,7 @@ peut réutiliser.
 
 ```text
 apps/
-  web/                 Site Formora et endpoints serveur
+  web/                 Site Dewem et endpoints serveur
 packages/
   auth/                Helpers partagés pour l'identité Supabase
   config/              Configurations TypeScript, ESLint et Prettier
@@ -105,7 +105,7 @@ appliqués au projet hébergé via l'éditeur SQL du tableau de bord Supabase.
 Gardez ces fichiers et la base hébergée synchronisés ; ne faites pas de
 modifications non documentées uniquement dans le tableau de bord.
 
-La fondation actuelle ne contient aucune table métier Formora, donnée initiale
+La fondation actuelle ne contient aucune table métier Dewem, donnée initiale
 ni politique Row Level Security.
 
 ## Comment une future requête devrait circuler
@@ -161,7 +161,7 @@ La fondation prépare les évolutions futures sans implémenter les fonctionnali
 du produit. Les éléments suivants restent à concevoir et à développer :
 
 - Écrans d'inscription, de connexion et de gestion de compte
-- Tables Formora, politiques et données initiales
+- Tables Dewem, politiques et données initiales
 - Tableaux de bord et parcours fitness/coaching
 - Buckets de stockage de fichiers et règles d'accès
 - Manifest PWA, service worker, mode hors ligne et expérience d'installation

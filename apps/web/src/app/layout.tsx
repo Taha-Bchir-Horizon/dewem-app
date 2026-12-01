@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Formora',
-  description: 'Formora application foundation',
+  title: 'Dewem',
+  description: 'Dewem application foundation',
 };
 
 export default function RootLayout({
@@ -13,7 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="bg-formora-background text-formora-ink min-h-screen font-sans antialiased">
+      <body className="bg-dewem-background text-dewem-ink min-h-screen font-sans antialiased">
         {children}
       </body>
     </html>

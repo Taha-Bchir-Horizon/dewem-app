@@ -1,6 +1,6 @@
 import type { User } from '@supabase/supabase-js';
 import type { SupabaseClient } from '@supabase/supabase-js';
-import type { Database } from '@formora/database/types';
+import type { Database } from '@dewem/database/types';
 
 export class AuthenticationRequiredError extends Error {
   constructor() {

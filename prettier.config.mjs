@@ -1,3 +1,3 @@
-import config from '@formora/config/prettier';
+import config from '@dewem/config/prettier';
 
 export default config;

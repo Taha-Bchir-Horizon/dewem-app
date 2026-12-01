@@ -1,5 +1,5 @@
 {
-  "extends": "@formora/config/typescript/nextjs.json",
+  "extends": "@dewem/config/typescript/nextjs.json",
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {

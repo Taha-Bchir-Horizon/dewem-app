@@ -1,5 +1,5 @@
 {
-  "name": "@formora/web",
+  "name": "@dewem/web",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -10,18 +10,18 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@formora/auth": "workspace:*",
-    "@formora/database": "workspace:*",
-    "@formora/ui": "workspace:*",
-    "@formora/utils": "workspace:*",
-    "@formora/validators": "workspace:*",
+    "@dewem/auth": "workspace:*",
+    "@dewem/database": "workspace:*",
+    "@dewem/ui": "workspace:*",
+    "@dewem/utils": "workspace:*",
+    "@dewem/validators": "workspace:*",
     "next": "^16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "swagger-ui-dist": "^5.36.0"
   },
   "devDependencies": {
-    "@formora/config": "workspace:*",
+    "@dewem/config": "workspace:*",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.7",

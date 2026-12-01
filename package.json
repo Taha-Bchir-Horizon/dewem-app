@@ -1,5 +1,5 @@
 {
-  "name": "formora",
+  "name": "dewem",
   "private": true,
   "packageManager": "pnpm@10.33.0",
   "engines": {
@@ -7,14 +7,14 @@
   },
   "scripts": {
     "build": "turbo run build",
-    "dev": "turbo run dev --filter=@formora/web",
+    "dev": "turbo run dev --filter=@dewem/web",
     "lint": "turbo run lint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "turbo run typecheck"
   },
   "devDependencies": {
-    "@formora/config": "workspace:*",
+    "@dewem/config": "workspace:*",
     "eslint": "^9.39.5",
     "prettier": "^3.6.2",
     "prettier-plugin-tailwindcss": "^0.6.14",

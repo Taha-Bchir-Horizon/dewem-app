@@ -7,7 +7,7 @@ settings:
 importers:
   .:
     devDependencies:
-      '@formora/config':
+      '@dewem/config':
         specifier: workspace:*
         version: link:packages/config
       eslint:
@@ -28,19 +28,19 @@ importers:
 
   apps/web:
     dependencies:
-      '@formora/auth':
+      '@dewem/auth':
         specifier: workspace:*
         version: link:../../packages/auth
-      '@formora/database':
+      '@dewem/database':
         specifier: workspace:*
         version: link:../../packages/database
-      '@formora/ui':
+      '@dewem/ui':
         specifier: workspace:*
         version: link:../../packages/ui
-      '@formora/utils':
+      '@dewem/utils':
         specifier: workspace:*
         version: link:../../packages/utils
-      '@formora/validators':
+      '@dewem/validators':
         specifier: workspace:*
         version: link:../../packages/validators
       next:
@@ -56,7 +56,7 @@ importers:
         specifier: ^5.36.0
         version: 5.36.0
     devDependencies:
-      '@formora/config':
+      '@dewem/config':
         specifier: workspace:*
         version: link:../../packages/config
       '@tailwindcss/postcss':
@@ -80,14 +80,14 @@ importers:
 
   packages/auth:
     dependencies:
-      '@formora/database':
+      '@dewem/database':
         specifier: workspace:*
         version: link:../database
       '@supabase/supabase-js':
         specifier: ^2.120.0
         version: 2.120.0
     devDependencies:
-      '@formora/config':
+      '@dewem/config':
         specifier: workspace:*
         version: link:../config
 
@@ -118,7 +118,7 @@ importers:
         specifier: ^0.0.1
         version: 0.0.1
     devDependencies:
-      '@formora/config':
+      '@dewem/config':
         specifier: workspace:*
         version: link:../config
       '@types/node':
@@ -137,13 +137,13 @@ importers:
         specifier: ^3.4.0
         version: 3.7.2
     devDependencies:
-      '@formora/config':
+      '@dewem/config':
         specifier: workspace:*
         version: link:../config
 
   packages/utils:
     devDependencies:
-      '@formora/config':
+      '@dewem/config':
         specifier: workspace:*
         version: link:../config
 
@@ -153,7 +153,7 @@ importers:
         specifier: ^4.1.12
         version: 4.6.7
     devDependencies:
-      '@formora/config':
+      '@dewem/config':
         specifier: workspace:*
         version: link:../config
 

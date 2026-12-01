@@ -1,5 +1,5 @@
 {
-  "name": "@formora/database",
+  "name": "@dewem/database",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -22,7 +22,7 @@
     "next": "^16.4.6"
   },
   "devDependencies": {
-    "@formora/config": "workspace:*",
+    "@dewem/config": "workspace:*",
     "@types/node": "^24.10.1"
   }
 }

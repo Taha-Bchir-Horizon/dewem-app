@@ -1,6 +1,6 @@
-# Formora
+# Dewem
 
-Formora is a mobile-first fitness and coaching product concept. This repository provides its web application and shared-service foundation; it intentionally does not implement product flows yet.
+Dewem is a mobile-first fitness and coaching product concept. This repository provides its web application and shared-service foundation; it intentionally does not implement product flows yet.
 
 ## Technology
 
@@ -81,4 +81,4 @@ The web app currently needs only `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUP
 
 ## Scope and next steps
 
-This repository contains an application shell and shared integration foundations, not Formora's business features. Business-specific tables, policies, seed data, authentication screens, dashboards, and PWA functionality are intentionally postponed. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/DATABASE.md](docs/DATABASE.md), and [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) before extending the workspace.
+This repository contains an application shell and shared integration foundations, not Dewem's business features. Business-specific tables, policies, seed data, authentication screens, dashboards, and PWA functionality are intentionally postponed. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/DATABASE.md](docs/DATABASE.md), and [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) before extending the workspace.

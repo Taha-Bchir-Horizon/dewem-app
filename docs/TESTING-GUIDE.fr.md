@@ -1,4 +1,4 @@
-# Guide de test de l'application Formora
+# Guide de test de l'application Dewem
 
 Utilisez ce guide **après avoir terminé le
 [guide d'installation](./SETUP.fr.md)**. Il explique comment vérifier
@@ -6,7 +6,7 @@ l'application dans le navigateur et exécuter les contrôles automatisés du
 dépôt.
 
 Il s'agit de vérifier la fondation, et non les fonctionnalités métier de
-Formora. Il n'y a pas encore d'écrans de connexion, de tables métier Formora
+Dewem. Il n'y a pas encore d'écrans de connexion, de tables métier Dewem
 ni de parcours fitness.
 
 ## Avant de commencer
@@ -91,7 +91,7 @@ Ouvrez ensuite Swagger UI :
 http://localhost:3000/api-docs
 ```
 
-Vérifiez que la page de l'API Formora s'affiche et liste les endpoints de
+Vérifiez que la page de l'API Dewem s'affiche et liste les endpoints de
 disponibilité. Pour tester une route depuis Swagger, développez son opération
 `GET`, choisissez **Try it out**, puis **Execute**. L'endpoint de disponibilité
 de l'application devrait renvoyer HTTP `200` et `{"status":"ok"}`.
@@ -159,7 +159,7 @@ problème, puis relancez la commande concernée.
 Après la réussite de `pnpm build`, démarrez le serveur de production :
 
 ```powershell
-pnpm --filter @formora/web exec next start --port 3000
+pnpm --filter @dewem/web exec next start --port 3000
 ```
 
 Répétez les tests du navigateur sur le serveur de production. Arrêtez-le avec
@@ -167,7 +167,7 @@ Ctrl+C lorsque vous avez terminé. Si le port 3000 est déjà utilisé, choisiss
 un autre port, par exemple :
 
 ```powershell
-pnpm --filter @formora/web exec next start --port 3100
+pnpm --filter @dewem/web exec next start --port 3100
 ```
 
 Utilisez alors `http://localhost:3100`.
@@ -196,7 +196,7 @@ La fondation actuelle ne contient volontairement aucun parcours produit. Ces
 vérifications ne testent pas :
 
 - L'inscription, la connexion ou les sessions utilisateur
-- Les tables Formora, les lectures/écritures en base ou les autorisations
+- Les tables Dewem, les lectures/écritures en base ou les autorisations
 - Les téléversements et téléchargements de fichiers
 - L'installation PWA ou le mode hors ligne
 - Un domaine de production déployé

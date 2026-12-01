@@ -1,6 +1,6 @@
-# Formora
+# Dewem
 
-Formora est un concept de produit mobile-first dédié au fitness et au coaching.
+Dewem est un concept de produit mobile-first dédié au fitness et au coaching.
 Ce dépôt fournit les bases de son application web et de ses services partagés ;
 les fonctionnalités du produit ne sont volontairement pas encore développées.
 
@@ -103,7 +103,7 @@ Aucune clé service-role n'est nécessaire pour cette fondation.
 ## Périmètre et prochaines étapes
 
 Ce dépôt contient une structure d'application et des bases d'intégration
-partagées, et non les fonctionnalités métier de Formora. Les tables
+partagées, et non les fonctionnalités métier de Dewem. Les tables
 spécifiques au produit, les politiques, les données initiales, les écrans
 d'authentification, les tableaux de bord et les fonctionnalités PWA sont
 volontairement reportés. Consultez le

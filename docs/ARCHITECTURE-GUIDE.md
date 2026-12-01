@@ -1,12 +1,12 @@
-# Formora Architecture: A Beginner-Friendly Guide
+# Dewem Architecture: A Beginner-Friendly Guide
 
-This guide explains how the main parts of Formora fit together without
+This guide explains how the main parts of Dewem fit together without
 assuming prior experience with monorepos, Next.js, or Supabase. For setup
 instructions, start with [SETUP.md](./SETUP.md).
 
 ## The short version
 
-Formora is one repository containing a web application and reusable code
+Dewem is one repository containing a web application and reusable code
 packages. The web application is built with Next.js. It can render pages in the
 browser and run trusted server-side code, so we do not need a separate backend
 application at this stage. Supabase is a hosted service that the app can use
@@ -29,7 +29,7 @@ flow has been implemented yet.
 ## What does "monorepo" mean?
 
 A **monorepo** is a single Git repository that holds multiple related
-applications and packages. Formora uses **pnpm workspaces** to install and link
+applications and packages. Dewem uses **pnpm workspaces** to install and link
 them, and **Turborepo** to run commands such as linting, type checking, and
 builds across the workspace.
 
@@ -42,7 +42,7 @@ while `packages/*` hold code it can reuse.
 
 ```text
 apps/
-  web/                 The Formora website and its server endpoints
+  web/                 The Dewem website and its server endpoints
 packages/
   auth/                Shared helpers for Supabase user identity
   config/              Shared TypeScript, ESLint, and Prettier settings
@@ -97,7 +97,7 @@ reviewed files in `supabase/migrations/` and applied to the hosted project
 through the Supabase Dashboard SQL Editor. Keep the files and hosted database
 in sync; do not make undocumented dashboard-only schema changes.
 
-No Formora business tables, seed data, or Row Level Security policies are
+No Dewem business tables, seed data, or Row Level Security policies are
 included in the current foundation.
 
 ## How a future request should flow
@@ -147,7 +147,7 @@ The foundation prepares for future work without implementing product
 functionality. Still to be designed and built are:
 
 - Sign-in and account-management screens
-- Formora-specific database tables, policies, and seed data
+- Dewem-specific database tables, policies, and seed data
 - Dashboards and fitness/coaching workflows
 - File-storage buckets and access rules
 - PWA manifest, service worker, offline behavior, and install experience

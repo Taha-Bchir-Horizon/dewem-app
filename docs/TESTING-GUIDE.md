@@ -1,11 +1,11 @@
-# Formora App Testing Guide
+# Dewem App Testing Guide
 
 Use this guide **after you have completed [SETUP.md](./SETUP.md)**. It walks
 through checking the running app in a browser and running the repository's
 automated quality commands.
 
-This is a foundation check, not a test of Formora business features. There are
-no sign-in screens, Formora database tables, or fitness workflows yet.
+This is a foundation check, not a test of Dewem business features. There are
+no sign-in screens, Dewem database tables, or fitness workflows yet.
 
 ## Before you begin
 
@@ -85,7 +85,7 @@ Then open Swagger UI:
 http://localhost:3000/api-docs
 ```
 
-Confirm the Formora API page loads and lists the System health endpoints.
+Confirm the Dewem API page loads and lists the System health endpoints.
 To test an endpoint from Swagger, expand its `GET` operation, choose **Try it
 out**, then **Execute**. The liveness endpoint should return HTTP `200` with
 `{"status":"ok"}`.
@@ -151,7 +151,7 @@ problem, then rerun the failing command.
 After `pnpm build` succeeds, start the production server:
 
 ```powershell
-pnpm --filter @formora/web exec next start --port 3000
+pnpm --filter @dewem/web exec next start --port 3000
 ```
 
 Repeat the browser checks against the production server. Stop it with Ctrl+C
@@ -159,7 +159,7 @@ when finished. If port 3000 is already occupied, use a different port, for
 example:
 
 ```powershell
-pnpm --filter @formora/web exec next start --port 3100
+pnpm --filter @dewem/web exec next start --port 3100
 ```
 
 Then use `http://localhost:3100` instead.
@@ -188,7 +188,7 @@ The current foundation intentionally has no product workflows. These checks do
 not test:
 
 - User registration, login, or session handling
-- Formora tables, database reads/writes, or data permissions
+- Dewem tables, database reads/writes, or data permissions
 - Storage uploads and downloads
 - PWA installation or offline behavior
 - A deployed production domain

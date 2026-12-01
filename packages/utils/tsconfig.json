@@ -1,4 +1,4 @@
 {
-  "extends": "@formora/config/typescript/library.json",
+  "extends": "@dewem/config/typescript/library.json",
   "include": ["src/**/*.ts"]
 }

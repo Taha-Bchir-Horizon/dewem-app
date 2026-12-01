@@ -1,20 +1,20 @@
-# Formora Team Setup
+# Dewem Team Setup
 
-This guide helps a new team member set up Formora on Windows, connect to the
+This guide helps a new team member set up Dewem on Windows, connect to the
 team's hosted Supabase project, run the web app, and verify the foundation.
 Follow the steps in order. You do not need Docker or a local Supabase
 installation.
 
 ## What you are setting up
 
-Formora is a pnpm/Turborepo monorepo. The current web application is
+Dewem is a pnpm/Turborepo monorepo. The current web application is
 `apps/web`, built with Next.js App Router. The app uses Next.js Route Handlers
 and Server Actions for server-side work, and shared code lives in `packages/`.
 Supabase is the hosted service for database, authentication, and future file
 storage.
 
 This repository is a foundation, not a finished product. It does not yet
-include sign-in screens, Formora business tables, dashboards, fitness workflows,
+include sign-in screens, Dewem business tables, dashboards, fitness workflows,
 or PWA installation.
 
 ### Supabase setup for the team
@@ -68,8 +68,8 @@ approved installation method instead. The expected pnpm version is `10.33.0`.
 Replace `<repository-url>` with the Git URL shared by the team:
 
 ```powershell
-git clone <repository-url> formora
-Set-Location .\formora
+git clone <repository-url> dewem
+Set-Location .\dewem
 ```
 
 Confirm that you are in the repository root. You should see `package.json`,
@@ -167,7 +167,7 @@ Open these URLs in your browser:
 
 | Purpose                            | URL                                                                                    |
 | ---------------------------------- | -------------------------------------------------------------------------------------- |
-| Formora home page                  | [http://localhost:3000](http://localhost:3000)                                         |
+| Dewem home page                    | [http://localhost:3000](http://localhost:3000)                                         |
 | Swagger interactive API docs       | [http://localhost:3000/api-docs](http://localhost:3000/api-docs)                       |
 | OpenAPI JSON                       | [http://localhost:3000/api/openapi.json](http://localhost:3000/api/openapi.json)       |
 | App liveness check                 | [http://localhost:3000/api/health](http://localhost:3000/api/health)                   |
@@ -180,7 +180,7 @@ port. Use the URL and port printed in the terminal.
 
 ### Check the app
 
-1. Visit the home page and confirm the Formora shell loads.
+1. Visit the home page and confirm the Dewem shell loads.
 2. Visit `/api-docs` and confirm the system endpoints are listed.
 3. Visit `/api/health`. Expected response: HTTP `200` and:
 
@@ -211,7 +211,7 @@ configuration error instead. Check the names and values in
 
 This check only contacts the hosted Supabase Auth health endpoint. It does not
 query application tables, test database permissions, or verify RLS policies.
-There are no Formora business tables or sign-in flows in the current
+There are no Dewem business tables or sign-in flows in the current
 foundation.
 
 After setup, follow the step-by-step [testing guide](./TESTING-GUIDE.md).
@@ -243,7 +243,7 @@ project is reachable; use `/api/health/supabase` for that check.
 After `pnpm build` succeeds, start the production server:
 
 ```powershell
-pnpm --filter @formora/web exec next start --port 3000
+pnpm --filter @dewem/web exec next start --port 3000
 ```
 
 Visit the URLs in the previous section, then press Ctrl+C to stop the server.

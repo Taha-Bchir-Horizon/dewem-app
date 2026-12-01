@@ -1,20 +1,20 @@
-# Installation de Formora pour l'équipe
+# Installation de Dewem pour l'équipe
 
-Ce guide accompagne les nouveaux membres de l'équipe pour installer Formora
+Ce guide accompagne les nouveaux membres de l'équipe pour installer Dewem
 sous Windows, connecter l'application au projet Supabase hébergé de l'équipe,
 démarrer le site et vérifier la fondation. Suivez les étapes dans l'ordre.
 Docker et une installation locale de Supabase ne sont pas nécessaires.
 
 ## Ce que vous allez installer
 
-Formora est un monorepo pnpm/Turborepo. L'application web actuelle se trouve
+Dewem est un monorepo pnpm/Turborepo. L'application web actuelle se trouve
 dans `apps/web` et utilise Next.js App Router. L'application utilise les Route
 Handlers et Server Actions de Next.js pour le code côté serveur ; le code
 partagé se trouve dans `packages/`. Supabase est le service hébergé prévu pour
 la base de données, l'authentification et le futur stockage de fichiers.
 
 Ce dépôt est une fondation, pas un produit terminé. Il ne contient pas encore
-d'écrans de connexion, de tables métier Formora, de tableaux de bord, de
+d'écrans de connexion, de tables métier Dewem, de tableaux de bord, de
 parcours fitness ni d'installation PWA.
 
 ### Configuration Supabase de l'équipe
@@ -72,8 +72,8 @@ attendue est `10.33.0`.
 Remplacez `<repository-url>` par l'URL Git communiquée par l'équipe :
 
 ```powershell
-git clone <repository-url> formora
-Set-Location .\formora
+git clone <repository-url> dewem
+Set-Location .\dewem
 ```
 
 Vérifiez que vous êtes à la racine du dépôt. Vous devriez voir `package.json`,
@@ -180,7 +180,7 @@ Ouvrez ces adresses dans votre navigateur :
 
 | Utilité                                        | Adresse                                                                                |
 | ---------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Page d'accueil de Formora                      | [http://localhost:3000](http://localhost:3000)                                         |
+| Page d'accueil de Dewem                        | [http://localhost:3000](http://localhost:3000)                                         |
 | Documentation interactive Swagger              | [http://localhost:3000/api-docs](http://localhost:3000/api-docs)                       |
 | JSON OpenAPI                                   | [http://localhost:3000/api/openapi.json](http://localhost:3000/api/openapi.json)       |
 | Vérification de disponibilité de l'application | [http://localhost:3000/api/health](http://localhost:3000/api/health)                   |
@@ -193,7 +193,7 @@ autre port. Utilisez l'adresse et le port affichés dans le terminal.
 
 ### Vérifier l'application
 
-1. Ouvrez la page d'accueil et vérifiez que l'interface Formora s'affiche.
+1. Ouvrez la page d'accueil et vérifiez que l'interface Dewem s'affiche.
 2. Ouvrez `/api-docs` et vérifiez que les endpoints système sont listés.
 3. Ouvrez `/api/health`. Résultat attendu : HTTP `200` et :
 
@@ -225,7 +225,7 @@ erreur de configuration du serveur. Vérifiez les noms et les valeurs dans
 Cette vérification contacte uniquement l'endpoint de santé Auth de Supabase.
 Elle ne consulte pas les tables applicatives et ne teste ni les permissions de
 la base ni les politiques RLS. La fondation actuelle ne contient aucune table
-métier Formora ni parcours de connexion.
+métier Dewem ni parcours de connexion.
 
 Après l'installation, suivez le
 [guide de test détaillé](./TESTING-GUIDE.fr.md).
@@ -258,7 +258,7 @@ hébergé est accessible ; utilisez `/api/health/supabase` pour vérifier cela.
 Après la réussite de `pnpm build`, démarrez le serveur de production :
 
 ```powershell
-pnpm --filter @formora/web exec next start --port 3000
+pnpm --filter @dewem/web exec next start --port 3000
 ```
 
 Visitez les adresses de la section précédente, puis appuyez sur Ctrl+C pour

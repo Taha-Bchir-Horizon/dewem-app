@@ -1,4 +1,4 @@
-import { getSupabasePublicEnv } from '@formora/database';
+import { getSupabasePublicEnv } from '@dewem/database';
 
 export const dynamic = 'force-dynamic';
 
