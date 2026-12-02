@@ -281,6 +281,14 @@ handoff is described in [apps/api/README.md](../apps/api/README.md).
 
 ```text
 apps/web/                 Next.js frontend and web-specific endpoints
+apps/web/src/app/page.tsx Shared Dewem workspace shell based on shadcn sidebar-07
+apps/web/src/app/train/ Training page
+apps/web/src/app/nutrition/ Nutrition page
+apps/web/src/app/progress/ Progress page
+apps/web/src/app/profile/ Profile page
+apps/web/src/components/app-sidebar.tsx  Shared sidebar and navigation
+apps/web/src/components/workspace-shell.tsx Shared responsive shell and theme switch
+apps/web/src/components/ui/ shadcn/ui components used by the web app
 apps/api/                 Backend handoff; README only until service setup
 packages/auth/            Shared Supabase identity/session helpers
 packages/config/          Shared TypeScript, ESLint, and Prettier configs
@@ -300,6 +308,14 @@ docs/                     Architecture, setup, database, and team guides
   `apps/web/src/features/<feature>`.
 - **Shared UI:** `packages/ui`. Keep feature-specific screens in the app until
   multiple consumers need them.
+- **Web shell and shadcn components:** extend the shared sidebar at
+  `apps/web/src/components/app-sidebar.tsx`; reusable generated components live
+  in `apps/web/src/components/ui`. To add a shadcn component, run
+  `npx shadcn@latest add <component>` from `apps/web`. Do not create a
+  separate navigation shell for each feature.
+- **Main pages:** `/`, `/train`, `/nutrition`, `/progress`, and `/profile`.
+  The shared workspace shell provides desktop sidebar navigation, mobile
+  bottom tabs, and a persistent light/dark theme toggle.
 - **Supabase clients and types:** `packages/database`.
 - **Authentication helpers:** `packages/auth`. Authentication establishes
   identity; server operations still need resource-level authorization.

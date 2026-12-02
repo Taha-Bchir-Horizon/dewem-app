@@ -7,6 +7,8 @@ Dewem is a mobile-first fitness and coaching product concept. This repository pr
 - **Workspace:** pnpm + Turborepo
 - **Web:** Next.js App Router, React, TypeScript
 - **UI foundation:** Tailwind CSS and shadcn/ui-compatible configuration
+- **Navigation and theme:** Shared desktop sidebar, mobile bottom navigation,
+  and persistent light/dark mode toggle
 - **API backend:** A separate service planned under `apps/api` (framework not selected yet)
 - **Web backend-for-frontend:** Next.js Route Handlers for web-specific endpoints
 - **Data and identity:** Supabase (PostgreSQL, Auth, and Storage when needed)
@@ -18,6 +20,12 @@ Dewem is a mobile-first fitness and coaching product concept. This repository pr
 ```text
 apps/
   web/                 Next.js frontend and web-specific endpoints
+    src/components/app-sidebar.tsx  Shared sidebar-based application shell
+    src/components/ui/              Shared shadcn/ui building blocks
+    src/app/train/                   Training page
+    src/app/nutrition/               Nutrition page
+    src/app/progress/                Progress page
+    src/app/profile/                 Profile page
   api/                 Reserved backend-service handoff; README only for now
 packages/
   auth/                Shared Supabase session and authorization helpers
@@ -63,6 +71,10 @@ The web app is available at [http://localhost:3000](http://localhost:3000).
 New team members should start with the [team setup guide](docs/SETUP.md), then use the [beginner-friendly architecture guide](docs/ARCHITECTURE-GUIDE.md) and [app testing guide](docs/TESTING-GUIDE.md).
 
 The web app's system documentation is available at [http://localhost:3000/api-docs](http://localhost:3000/api-docs), with its OpenAPI document at [http://localhost:3000/api/openapi.json](http://localhost:3000/api/openapi.json). These web health routes are not the separate business API. The frontend API base URL is configured with `NEXT_PUBLIC_API_BASE_URL`; use `getApiUrl()` from `apps/web/src/lib/api-client.ts` when adding frontend requests. The backend team can select its framework and initialize `apps/api` independently.
+
+The home page uses the shared shadcn `sidebar-07` shell as the starting
+workspace for frontend development. Extend the existing sidebar and navigation
+instead of creating a separate app shell for each feature.
 
 ## Workspace commands
 

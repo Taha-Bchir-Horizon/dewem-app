@@ -45,6 +45,12 @@ peut réutiliser.
 ```text
 apps/
   web/                 Frontend Next.js et endpoints propres au site
+    src/components/app-sidebar.tsx  Shell partagé avec barre latérale
+    src/components/ui/              Composants shadcn/ui partagés
+    src/app/train/                   Page Entraînement
+    src/app/nutrition/               Page Nutrition
+    src/app/progress/                Page Progression
+    src/app/profile/                 Page Profil
   api/                 Point de départ backend (README uniquement, non implémenté)
 packages/
   auth/                Helpers partagés pour l'identité Supabase
@@ -73,8 +79,20 @@ documentation OpenAPI ; ils ne constituent pas le futur backend métier.
 - À mesure que le produit grandit, le code des fonctionnalités peut être
   organisé sous `apps/web/src/features/<fonctionnalite>`.
 
+La page d'accueil utilise le bloc shadcn `sidebar-07` comme shell commun de
+l'application. La navigation Dewem se trouve dans
+`apps/web/src/components/app-sidebar.tsx` et les composants shadcn réutilisables
+dans `apps/web/src/components/ui`. Les membres de l'équipe doivent étendre ces
+éléments communs au lieu de créer un shell distinct pour chaque fonctionnalité.
+
+Les cinq sections principales sont de vraies routes Next.js : `/`,
+`/train`, `/nutrition`, `/progress` et `/profile`. Sur ordinateur, elles
+utilisent la barre latérale partagée ; sur mobile, une barre d'onglets est
+affichée en bas. Le bouton de thème alterne entre le mode clair et sombre et
+mémorise le choix.
+
 L'application gère également sa présentation : composants React, styles
-Tailwind et mise en page. Les composants partagés vont dans `packages/ui`
+Tailwind et mise en page. Les utilitaires UI partagés vont dans `packages/ui`
 lorsqu'ils sont réellement réutilisés.
 
 ### `apps/api` : le backend séparé

@@ -43,6 +43,12 @@ while `packages/*` hold code it can reuse.
 ```text
 apps/
   web/                 Next.js frontend and web-specific endpoints
+    src/components/app-sidebar.tsx  Shared sidebar-based application shell
+    src/components/ui/              Shared shadcn/ui components
+    src/app/train/                   Training page
+    src/app/nutrition/               Nutrition page
+    src/app/progress/                Progress page
+    src/app/profile/                 Profile page
   api/                 Backend API handoff (README only, not implemented)
 packages/
   auth/                Shared helpers for Supabase user identity
@@ -71,8 +77,19 @@ the future business API.
 - Feature code can be organized under `apps/web/src/features/<feature>` as the
   product grows.
 
+The home page uses the shared shadcn `sidebar-07` block as the starting app
+shell. Its Dewem navigation lives in `apps/web/src/components/app-sidebar.tsx`;
+reusable shadcn components live in `apps/web/src/components/ui`. Team members
+should extend these shared patterns rather than creating a separate shell for
+each feature.
+
+The five main areas are real Next.js routes: `/`, `/train`, `/nutrition`,
+`/progress`, and `/profile`. Desktop uses the shared sidebar; mobile uses a
+bottom tab bar. The theme button switches between light and dark mode and
+remembers the selected mode.
+
 The app also owns its presentation: React components, Tailwind styling, and
-page layout. Shared UI pieces belong in `packages/ui` when there is a real
+page layout. Shared UI utilities belong in `packages/ui` when there is a real
 reuse benefit.
 
 ### `apps/api`: the separate backend

@@ -9,6 +9,8 @@ les fonctionnalités du produit ne sont volontairement pas encore développées.
 - **Espace de travail :** pnpm + Turborepo
 - **Web :** Next.js App Router, React, TypeScript
 - **Fondation UI :** Tailwind CSS et configuration compatible avec shadcn/ui
+- **Navigation et thème :** barre latérale desktop, navigation mobile en bas
+  et bouton persistant pour le mode clair/sombre
 - **Backend API :** service séparé prévu dans `apps/api` (framework pas encore choisi)
 - **Backend-for-Frontend web :** Route Handlers Next.js pour les endpoints propres au site
 - **Données et identité :** Supabase (PostgreSQL, Auth et Storage si nécessaire)
@@ -20,6 +22,12 @@ les fonctionnalités du produit ne sont volontairement pas encore développées.
 ```text
 apps/
   web/                 Frontend Next.js et endpoints propres au site
+    src/components/app-sidebar.tsx  Shell partagé avec barre latérale
+    src/components/ui/              Composants shadcn/ui partagés
+    src/app/train/                   Page Entraînement
+    src/app/nutrition/               Page Nutrition
+    src/app/progress/                Page Progression
+    src/app/profile/                 Page Profil
   api/                 Dossier réservé au backend (README uniquement pour le moment)
 packages/
   auth/                Helpers partagés de session et d'autorisation Supabase
@@ -69,6 +77,10 @@ pnpm dev
 
 L'application est disponible à l'adresse
 [http://localhost:3000](http://localhost:3000).
+
+La page d'accueil utilise le shell partagé shadcn `sidebar-07` comme base de
+travail frontend. Étendez la barre latérale et sa navigation existantes au
+lieu de créer un shell différent pour chaque fonctionnalité.
 
 Les nouveaux membres de l'équipe peuvent commencer par le
 [guide d'installation](docs/SETUP.fr.md), puis consulter le

@@ -300,6 +300,14 @@ avec des politiques RLS appropriées. Le rôle du backend est décrit dans
 
 ```text
 apps/web/                 Frontend Next.js et endpoints propres au site
+apps/web/src/app/page.tsx Shell Dewem partagé basé sur shadcn sidebar-07
+apps/web/src/app/train/ Page Entraînement
+apps/web/src/app/nutrition/ Page Nutrition
+apps/web/src/app/progress/ Page Progression
+apps/web/src/app/profile/ Page Profil
+apps/web/src/components/app-sidebar.tsx  Barre latérale et navigation partagées
+apps/web/src/components/workspace-shell.tsx Shell responsive et thème partagés
+apps/web/src/components/ui/ Composants shadcn/ui utilisés par le site
 apps/api/                 Point de départ backend ; README uniquement pour l'instant
 packages/auth/            Helpers partagés d'identité et de session Supabase
 packages/config/          Configurations TypeScript, ESLint et Prettier
@@ -320,6 +328,14 @@ docs/                     Guides d'architecture, d'installation et d'équipe
   le code associé sous `apps/web/src/features/<fonctionnalite>`.
 - **Interface partagée :** `packages/ui`. Gardez les écrans propres à une
   fonctionnalité dans l'application tant qu'ils ne sont pas réutilisés.
+- **Shell web et composants shadcn :** étendez la barre latérale partagée dans
+  `apps/web/src/components/app-sidebar.tsx` ; les composants générés se
+  trouvent dans `apps/web/src/components/ui`. Pour ajouter un composant shadcn,
+  exécutez `npx shadcn@latest add <component>` depuis `apps/web`. Ne créez pas
+  une navigation distincte pour chaque fonctionnalité.
+- **Pages principales :** `/`, `/train`, `/nutrition`, `/progress` et
+  `/profile`. Le shell partagé fournit une barre latérale sur ordinateur, des
+  onglets en bas sur mobile et un bouton de thème clair/sombre persistant.
 - **Clients et types Supabase :** `packages/database`.
 - **Helpers d'authentification :** `packages/auth`. L'identité ne remplace
   pas les vérifications d'autorisation sur les ressources.
